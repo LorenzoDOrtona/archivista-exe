@@ -1,0 +1,18 @@
+{
+ "canale": "prova",
+ "numero": 15,
+ "commit": "32af3c5",
+ "data": "2026-12-24",
+ "novita": "Pulsante «Cerca aggiornamenti», con versioni firmate",
+ "base": "c8e42ffed37a0871c88e566fe809e2e7df8f63fe",
+ "file": {
+  "Archivista.exe": {
+   "sha256": "42e66d5d5b60fb5d67d8160d58ce6b131ecaa0c210fbb20f824c9b97b79e9212",
+   "dimensione": 25645524
+  },
+  "archivista-cli.exe": {
+   "sha256": "d78fbef0d4ce685317fb4aa2a9c95cfea12872009717900792b1825696054c4c",
+   "dimensione": 22513336
+  }
+ }
+}
