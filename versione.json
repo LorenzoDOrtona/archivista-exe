@@ -1,0 +1,18 @@
+{
+ "canale": "prova",
+ "numero": 19,
+ "commit": "df09602",
+ "data": "2026-12-27",
+ "novita": "Trova casi: pertinenti separati dagli altri, tipo di documento, temi più severi",
+ "base": "43a9f8613f5374f2a9db8c133462974aba0e472c",
+ "file": {
+  "Archivista.exe": {
+   "sha256": "f041969be2ff2aa440dcaad801c6363839ef066a1e366e6452cadb9c99142daa",
+   "dimensione": 25801592
+  },
+  "archivista-cli.exe": {
+   "sha256": "9654df8f98a8c4353bb2460a8225c6cd33ec2da6356b9f11162132b699fb0a85",
+   "dimensione": 22665900
+  }
+ }
+}
